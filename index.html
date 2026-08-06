@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ForgeAI - AI Business Builder</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#020617;
+color:white;
+}
+
+header{
+padding:20px;
+display:flex;
+justify-content:space-between;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.logo span{
+color:#38bdf8;
+}
+
+.container{
+padding:25px;
+text-align:center;
+}
+
+.card{
+background:#111827;
+padding:25px;
+border-radius:20px;
+margin-top:20px;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:0;
+padding:15px 25px;
+border-radius:12px;
+font-size:16px;
+}
+
+textarea{
+width:90%;
+height:120px;
+border-radius:10px;
+padding:15px;
+margin-top:20px;
+}
+
+
+.result{
+text-align:left;
+line-height:1.6;
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+Forge<span>AI</span>
+</div>
+
+<div>
+🚀
+</div>
+
+</header>
+
+
+
+<div class="container">
+
+
+<h1>
+Turn ideas into businesses with AI
+</h1>
+
+
+<p>
+Create business plans, marketing strategies and startup ideas.
+</p>
+
+
+
+<div class="card">
+
+
+<h2>
+AI Business Generator
+</h2>
+
+
+<textarea id="idea"
+placeholder="Example: I want to start a coffee shop"></textarea>
+
+
+<br><br>
+
+
+<button onclick="generate()">
+Generate Plan
+</button>
+
+
+</div>
+
+
+
+<div class="card result" id="result">
+
+Your business plan will appear here.
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+Premium ⭐
+</h2>
+
+<p>
+Unlimited AI plans<br>
+Marketing strategies<br>
+Business growth tools
+</p>
+
+
+<button>
+Upgrade
+</button>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+function generate(){
+
+
+let idea=document.getElementById("idea").value;
+
+
+if(!idea){
+
+alert("Write your business idea first!");
+
+return;
+
+}
+
+
+
+document.getElementById("result").innerHTML=`
+
+<h2>Your ForgeAI Plan</h2>
+
+<b>Business idea:</b><br>
+${idea}
+
+<br><br>
+
+<b>Business model:</b><br>
+Create a service or product around this idea.
+
+<br><br>
+
+<b>Target customers:</b><br>
+People who need this solution.
+
+<br><br>
+
+<b>Marketing:</b><br>
+TikTok, Instagram, SEO and online advertising.
+
+<br><br>
+
+<b>First 30 days:</b><br>
+Create offer, find customers, collect feedback and improve.
+
+`;
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
